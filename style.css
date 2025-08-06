@@ -1,0 +1,159 @@
+*{
+    margin: 0px;
+
+}
+#links{
+    border: solid 1px;
+    height: 50px;
+    background-color: red;
+    line-height: 50px;
+}
+#text1,#text2,#text3,#text4,#text5{
+    color: black;
+    font-size: 32px;
+    font-style: italic;
+    text-decoration: none;
+    padding-right: 105px;
+}
+#text1{
+    padding-left: 110px;
+}
+.out1{
+    border: solid 1px;
+    height: 150px;
+    display: flex;
+}
+#in1,#in2{
+    border: solid 1px;
+    height: 150px;
+}
+#in1{
+    width: 250px;
+padding-left: 50px;
+}
+#in2{
+    width: 1750px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+    
+}
+#clg{
+    font-size: 54px;
+    
+}
+#txt1{
+    font-size: 38px;
+   
+    color: orangered;
+}
+#txt2{
+    font-size: 38px;
+    color: blue;
+}
+#ugc{
+    font-size: 32px;
+    background-color:aqua;
+    color:brown
+
+    
+}
+#navbox{
+    border:1px;
+    height: 50px;
+
+}
+ul li{
+    border: solid 1px;
+    height: 50px;
+    width: 200px;
+    float: left;
+    text-align: center;
+    background-color:navy;
+    line-height: 50px;
+    border-radius: 20px;
+    margin-right: 8px;
+    margin-bottom: 1px;
+
+}
+ul li a{
+    color:aliceblue;
+    font-size: 28px;
+    text-decoration: none;
+    font-style: italic;
+}
+ul{
+    list-style: none;
+}
+ul li ul li{
+    display: none;
+}
+ul li:hover ul li{
+    display:block;
+    z-index: 1;
+    position: relative;
+}
+ul li:hover{
+    background-color: orangered;
+}
+
+.logos{
+    border: solid 1px;
+    height: 200px;
+    display: flex;
+    justify-content: space-between;
+    background-color:white;
+}
+#lg1,#lg2,#lg3,#lg4,#lg5,#lg6,#lg7{
+    border: solid 1px hidden;
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    
+    
+}
+.obox{
+    border: solid 1px;
+    height: 400px;
+    display: flex;
+    justify-content: space-between;
+    
+    
+}
+#inbox1,#inbox2,#inbox3{
+    border:solid 1px;
+    height: 400px;
+}
+#inbox1{
+    width:700px;
+    background-image: url(bg1.jpeg);
+    background-repeat: no-repeat;
+    background-size: 700px 400px;
+    animation-name: imgchange;
+    animation-duration: 30s;
+    animation-iteration-count: infinite;
+
+}
+@keyframes imgchange{
+    0%{
+        background-image: url(bg2.jpeg);
+    }
+    10%
+    {
+        background-image: url(bg3.jpeg);
+    }
+    20%{
+        background-image: url(bg5.jpeg);
+    }
+    30%{
+        background-image: url(bg6.jpeg);
+    }
+    40%
+    {
+        background-image: url(bg8.jpeg);
+    }
+   
+}
+#inbox2,#inbox3{
+    width: 400px;
+    text-align: center;
+}
